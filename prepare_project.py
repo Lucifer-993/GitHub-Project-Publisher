@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -84,9 +85,16 @@ def which(name):
 
 
 def run(argv, cwd=None, capture=True):
+    environment = os.environ.copy()
+    tool_paths = [
+        r"C:\Program Files\Git\cmd",
+        r"C:\Program Files\GitHub CLI",
+    ]
+    environment["PATH"] = ";".join(tool_paths) + ";" + environment.get("PATH", "")
     result = subprocess.run(
         argv,
         cwd=cwd,
+        env=environment,
         text=True,
         stdout=subprocess.PIPE if capture else None,
         stderr=subprocess.STDOUT if capture else None,

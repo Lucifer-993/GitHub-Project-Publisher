@@ -1,0 +1,23 @@
+# Project Release Checklist
+
+- Project purpose:
+- Supported platforms:
+- Install command:
+- Test command:
+- Build command:
+- License:
+- Copyright holder:
+- Repository owner:
+- Repository name:
+- Visibility:
+- Description:
+- Topics:
+- Branch:
+- Tag:
+- Secrets scanned:
+- Git status reviewed:
+- CI validation:
+- Release asset:
+- Pages/deployment:
+- Rollback plan:
+- Approval:

@@ -1,0 +1,15 @@
+name: Bug report
+description: Report a bug
+body:
+  - type: textarea
+    attributes:
+      label: Problem
+      description: What happened and what was expected?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Exact steps and environment.
+    validations:
+      required: true

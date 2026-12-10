@@ -54,3 +54,13 @@ Place `copilot-instructions.md` and `agent.md` under the agent environment, or g
 3. `prepare_project.py`
 
 The agent should run preview, generate only after requirements are known, and publish only with exact explicit confirmation.
+
+
+---
+
+## 💖 Support the Developer & Keep It Free
+
+If this toolbox saved your billable hours and improved your workflow, consider supporting development and future maintenance:
+
+* **Developer:** Ashapura Digitals ([https://bhashya.in/ad](https://bhashya.in/ad))
+* **UPI / Support ID:** `sb8045@kotak` (or scan the QR directly inside the app!)
